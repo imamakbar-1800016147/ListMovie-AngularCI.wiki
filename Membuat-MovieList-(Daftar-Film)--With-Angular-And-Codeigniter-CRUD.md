@@ -33,6 +33,8 @@
 ![c home2](https://user-images.githubusercontent.com/62318068/88657835-b2e66100-d0fc-11ea-8d3f-16b3a02f41f0.JPG)
 
 **BAGIAN BACK END CODEIGNITER**
+
+
 1 Download CodeIgniter pindahke ke htdocs ubah menjadi rest-api
 2 Buat Database localhost/phpmyadmin
 Tampilan Database
@@ -43,6 +45,8 @@ Tampilan Database
 ![fungsicoding](https://user-images.githubusercontent.com/62318068/88660450-ef1bc080-d100-11ea-9eac-0fa3c433297b.JPG)
 
 **BAGIAN INTEGRASI ANGULAR DAN CI**
+
+
 1.Koneksikan Ke Rest Api
 2. Membuat service api
   ng g service api 
@@ -50,6 +54,8 @@ Tampilan Database
 ![api](https://user-images.githubusercontent.com/62318068/88657816-abbf5300-d0fc-11ea-9a3a-a184c37db967.JPG)
 
 **BAGIAN MELAKUKAN CRUD**
+
+
 1.Bagian Login Tampilan
 ![tampilanLOG](https://user-images.githubusercontent.com/62318068/88660819-aa445980-d101-11ea-8106-d252db7a274d.JPG)
 2.Isi dengan username sesuai isi coding kalau salah tidak akan masuk
