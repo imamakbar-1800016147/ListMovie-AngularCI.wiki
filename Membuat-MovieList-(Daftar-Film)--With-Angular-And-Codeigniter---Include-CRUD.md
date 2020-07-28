@@ -1,3 +1,6 @@
+****MUHAMMAD IMAM AKBAR / 1800016147 - TEKWEB LANJUT B - PRAKTIKUM TEKWEB LANJUT F****
+
+
 BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular 
 1.Buka Cmd SEPERTI BIASA ketik ng new daftar-film ( membuat folder angular)
 2.buat folder untuk tambah,hapus dan folder home
