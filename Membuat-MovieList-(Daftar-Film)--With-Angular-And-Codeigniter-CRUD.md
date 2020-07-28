@@ -1,7 +1,7 @@
 ****MUHAMMAD IMAM AKBAR / 1800016147 - TEKWEB LANJUT B - PRAKTIKUM TEKWEB LANJUT F****
 
 
-BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular 
+**BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular **
 1.Buka Cmd SEPERTI BIASA ketik ng new daftar-film ( membuat folder angular)
 2.buat folder untuk tambah,hapus dan folder home
   ng g c home
@@ -12,7 +12,8 @@ BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular
 3.Membuat folder material : ng add @angular/material
 4.AppModule.ts
 ![app module](https://user-images.githubusercontent.com/62318068/88657818-ac57e980-d0fc-11ea-9cb2-3bfe9f2fb0a0.JPG)
-5.AppComponent.html
+5.AppComponent.html ( MENGATUR ROUTER)
+![00](https://user-images.githubusercontent.com/62318068/88678454-af60d300-d118-11ea-9962-d5ceddf1d54f.JPG)
 6 Coding pada login sekaligus pengaturan untuk routing dan CSS dan hanya bisa login sesuai nama yang ada di coding
 ![c login1](https://user-images.githubusercontent.com/62318068/88657842-b4b02480-d0fc-11ea-8b15-607794affd9a.JPG)
 ![c login2](https://user-images.githubusercontent.com/62318068/88657843-b548bb00-d0fc-11ea-9c76-6343be5ae3c4.JPG)
@@ -29,7 +30,7 @@ BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular
 ![c home1](https://user-images.githubusercontent.com/62318068/88657832-b11c9d80-d0fc-11ea-97af-24141910d21a.JPG)
 ![c home2](https://user-images.githubusercontent.com/62318068/88657835-b2e66100-d0fc-11ea-8d3f-16b3a02f41f0.JPG)
 
-BAGIAN BACK END CODEIGNITE
+**BAGIAN BACK END CODEIGNITER**
 1 Download CodeIgniter pindahke ke htdocs ubah menjadi rest-api
 2 Buat Database localhost/phpmyadmin
 Tampilan Database
@@ -39,14 +40,14 @@ Tampilan Database
 4. coding fungsi api agar koneksi ke database
 ![fungsicoding](https://user-images.githubusercontent.com/62318068/88660450-ef1bc080-d100-11ea-9eac-0fa3c433297b.JPG)
 
-BAGIAN INTEGRASI ANGULAR DAN CI
+**BAGIAN INTEGRASI ANGULAR DAN CI**
 1.Koneksikan Ke Rest Api
 2. Membuat service api
   ng g service api 
 3.coding service api.ts agar connect
 ![api](https://user-images.githubusercontent.com/62318068/88657816-abbf5300-d0fc-11ea-9a3a-a184c37db967.JPG)
 
-BAGIAN MELAKUKAN CRUD
+**BAGIAN MELAKUKAN CRUD**
 1.Bagian Login Tampilan
 ![tampilanLOG](https://user-images.githubusercontent.com/62318068/88660819-aa445980-d101-11ea-8106-d252db7a274d.JPG)
 2.Isi dengan username sesuai isi coding kalau salah tidak akan masuk
